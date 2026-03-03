@@ -296,6 +296,11 @@ body {
 }
 
 @media (max-width: 768px) {
+    .hero {
+        padding-top: 85px;
+        padding-bottom: 40px;
+    }
+    
     .hero__btn {
         padding: 8px 18px;
         font-size: 16px;
@@ -980,74 +985,74 @@ body {
 
 @media (max-width: 768px) {
     .footer {
-    padding-top: 40px;
-    padding-bottom: 40px;
-}
-
-.footer__container {
-    flex-direction: column;
-}
-
-.footer__contact {
-    margin-bottom: 40px;
-}
-
-.footer__contact__title { 
-    font-size: 24px; 
-    margin-bottom: 16px;
-}
-
-.footer__contact__email {
-    font-size: 18px; 
-}
-
-.footer__career {
-    margin-bottom: 40px;
-}
-
-.footer__career__title { 
-    font-size: 24px; 
-    margin-bottom: 16px;
-}
-
-.footer__career__email { 
-    font-size: 18px; 
-}
-
-.footer__copyright { 
-    font-size: 16px; 
-}
-
-.footer__address {
-    margin-bottom: 40px;
-}
-
-.footer__address__title { 
-    font-size: 24px; 
-    margin-bottom: 16px;
-}
-
-.footer__address__link { 
-    font-size: 18px; 
-}
-
-.footer__address__link:hover {
-    opacity: 0.7;
-}
-
-.footer__address__link:active {
-    opacity: 0.3;
-}
-
-.footer__social__title { 
-    font-size: 24px; 
-    margin-bottom: 16px;
-}
-
-.footer__social__item__link { 
-    font-size: 18px; 
-}
- 
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    
+    .footer__container {
+        flex-direction: column;
+    }
+    
+    .footer__contact {
+        margin-bottom: 40px;
+    }
+    
+    .footer__contact__title { 
+        font-size: 24px; 
+        margin-bottom: 16px;
+    }
+    
+    .footer__contact__email {
+        font-size: 18px; 
+    }
+    
+    .footer__career {
+        margin-bottom: 40px;
+    }
+    
+    .footer__career__title { 
+        font-size: 24px; 
+        margin-bottom: 16px;
+    }
+    
+    .footer__career__email { 
+        font-size: 18px; 
+    }
+    
+    .footer__copyright { 
+        font-size: 16px; 
+    }
+    
+    .footer__address {
+        margin-bottom: 40px;
+    }
+    
+    .footer__address__title { 
+        font-size: 24px; 
+        margin-bottom: 16px;
+    }
+    
+    .footer__address__link { 
+        font-size: 18px; 
+    }
+    
+    .footer__address__link:hover {
+        opacity: 0.7;
+    }
+    
+    .footer__address__link:active {
+        opacity: 0.3;
+    }
+    
+    .footer__social__title { 
+        font-size: 24px; 
+        margin-bottom: 16px;
+    }
+    
+    .footer__social__item__link { 
+        font-size: 18px; 
+    }
+    
 }
 
 /* Footer end */

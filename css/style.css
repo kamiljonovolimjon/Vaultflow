@@ -323,6 +323,11 @@ body {
 }
 
 @media (max-width: 502px) {
+    .hero {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
     .hero__btn {
         padding: 5px 10px;
         font-size: 12px;
